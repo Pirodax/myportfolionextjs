@@ -227,6 +227,97 @@ export const featuredWork: WorkEntry[] = [
 ];
 
 /* --------------------------------------------------------------------------
+   Awards — competitive results, with the work behind them.
+   -------------------------------------------------------------------------- */
+
+export const awards = [
+  {
+    id: "imperial-ai-hack-2026",
+    date: { en: "Nov 2026", fr: "Nov. 2026" } as Bilingual,
+    place: { en: "London, United Kingdom", fr: "Londres, Royaume-Uni" } as Bilingual,
+    result: {
+      en: "3rd place, Autonomous Agents track",
+      fr: "3e place, catégorie Autonomous Agents",
+    } as Bilingual,
+    event: {
+      en: "Imperial AI Hackathon, Imperial College London",
+      fr: "Imperial AI Hackathon, Imperial College London",
+    } as Bilingual,
+    title: {
+      en: "Varta: a runtime guardrail for open-weight agents",
+      fr: "Varta : un garde-fou d'exécution pour les agents à poids ouverts",
+    } as Bilingual,
+    team: "Miguel Lopez, John Taylor, Umer Ahmed",
+    body: [
+      {
+        en: "The finale of Imperial AI Week in London: more than 400 students building agentic AI products in 24 hours, on 14 and 15 November 2026.",
+        fr: "La finale de l'Imperial AI Week, à Londres : plus de 400 étudiants construisant des produits d'IA agentique en 24 heures, les 14 et 15 novembre 2026.",
+      },
+      {
+        en: "The problem we picked: Anthropic, gold sponsor of the week, shared that developers approve 93% of agent permission prompts, mostly without reading them. Closed models come with a full safety stack. Open-weight models ship as raw weights, run locally with access to your files and secrets, and leave the defence entirely to you.",
+        fr: "Le problème que nous avons choisi : Anthropic, sponsor principal de la semaine, a indiqué que les développeurs approuvent 93 % des demandes d'autorisation des agents, le plus souvent sans les lire. Les modèles fermés arrivent avec toute une pile de sécurité. Les modèles à poids ouverts arrivent bruts, tournent en local avec accès à vos fichiers et à vos secrets, et vous laissent seul responsable de la défense.",
+      },
+      {
+        en: "Varta sits between the agent and its tools, like a proxy, and protects against prompt injection hidden in emails, repositories or web pages. Every tool call first goes through deterministic policies; a blocked action comes back with a reason, so the agent can correct itself. A classifier fine-tuned with Adaption on more than 50,000 attack examples then catches adversarial payloads, and ambiguous cases are checked by a read-only researcher agent using Tavily search.",
+        fr: "Varta s'intercale entre l'agent et ses outils, comme un proxy, et protège contre les injections de prompt cachées dans des e-mails, des dépôts ou des pages web. Chaque appel d'outil passe d'abord par des politiques déterministes ; une action bloquée revient avec sa raison, pour que l'agent puisse se corriger. Un classifieur affiné avec Adaption sur plus de 50 000 exemples d'attaques repère ensuite les charges adverses, et les cas ambigus sont vérifiés par un agent chercheur en lecture seule, qui s'appuie sur la recherche Tavily.",
+      },
+      {
+        en: "Two layers of defence: deterministic safety from the architecture, probabilistic safety from the model.",
+        fr: "Deux couches de défense : une sécurité déterministe portée par l'architecture, une sécurité probabiliste portée par le modèle.",
+      },
+    ] as Bilingual[],
+    diagram: {
+      src: "/Projet_Varta/guard-pipeline.png",
+      caption: {
+        en: "The guard pipeline every tool call goes through.",
+        fr: "Le pipeline de garde par lequel passe chaque appel d'outil.",
+      } as Bilingual,
+    },
+    photos: [
+      {
+        src: "/Projet_Varta/team.png",
+        alt: { en: "The Varta team in front of a whiteboard", fr: "L'équipe Varta devant un tableau blanc" } as Bilingual,
+      },
+      {
+        src: "/Projet_Varta/hackathon-room.png",
+        alt: { en: "The lecture hall during the opening of the hackathon", fr: "L'amphithéâtre pendant l'ouverture du hackathon" } as Bilingual,
+      },
+      {
+        src: "/Projet_Varta/certificate.png",
+        alt: { en: "Imperial AI Hackathon certificate", fr: "Certificat de l'Imperial AI Hackathon" } as Bilingual,
+      },
+    ],
+    links: [
+      {
+        label: { en: "Source code on GitHub", fr: "Code source sur GitHub" } as Bilingual,
+        href: "https://github.com/ua245/varta-openweight-guard",
+      },
+    ],
+  },
+];
+
+/* --------------------------------------------------------------------------
+   Outside work.
+   -------------------------------------------------------------------------- */
+
+export const interests = [
+  {
+    label: { en: "Music", fr: "Musique" } as Bilingual,
+    text: {
+      en: "Jazz piano and electric guitar.",
+      fr: "Piano jazz et guitare électrique.",
+    } as Bilingual,
+  },
+  {
+    label: { en: "Mountains", fr: "Montagne" } as Bilingual,
+    text: {
+      en: "Climbing, and long-distance treks, most recently the Tour du Mont Blanc.",
+      fr: "Escalade et treks au long cours — dernier en date, le Tour du Mont-Blanc.",
+    } as Bilingual,
+  },
+];
+
+/* --------------------------------------------------------------------------
    Education, methods, and the life outside the lab.
    -------------------------------------------------------------------------- */
 
