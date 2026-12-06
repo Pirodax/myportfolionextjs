@@ -31,6 +31,15 @@ export default function SiteHeader() {
             ))}
           </ul>
 
+          <a
+            href={identity.cv}
+            target="_blank"
+            rel="noreferrer"
+            className="font-medium text-ink underline decoration-rule decoration-1 underline-offset-[0.3em] transition-colors hover:text-trace hover:decoration-trace"
+          >
+            CV
+          </a>
+
           <button
             type="button"
             onClick={() => setLanguage(language === 'en' ? 'fr' : 'en')}

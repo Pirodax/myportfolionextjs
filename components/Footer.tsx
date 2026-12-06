@@ -7,12 +7,12 @@ const COPY = {
   en: {
     title: 'Get in touch',
     body: 'If any of this overlaps with what your group is working on, write to me. Email reaches me fastest, and I answer every message.',
-    cv: 'Curriculum vitae (PDF)',
+    cv: 'CV (PDF)',
   },
   fr: {
     title: 'Me contacter',
     body: "Si quelque chose ici recoupe les travaux de votre équipe, écrivez-moi. L'e-mail est le plus direct, et je réponds à tous les messages.",
-    cv: 'Curriculum vitae (PDF)',
+    cv: 'CV (PDF)',
   },
 };
 
@@ -51,6 +51,8 @@ export default function Footer() {
         <li>
           <a
             href={identity.cv}
+            target="_blank"
+            rel="noreferrer"
             className="text-ink underline decoration-rule decoration-1 underline-offset-[0.3em] transition-colors hover:text-trace hover:decoration-trace"
           >
             {copy.cv}

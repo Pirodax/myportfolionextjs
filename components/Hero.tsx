@@ -16,7 +16,7 @@ export default function Hero() {
     { label: identity.email, href: `mailto:${identity.email}` },
     { label: 'GitHub', href: identity.github },
     { label: 'LinkedIn', href: identity.linkedin },
-    { label: language === 'en' ? 'Curriculum vitae' : 'CV', href: identity.cv },
+    { label: 'CV', href: identity.cv },
   ];
 
   return (
@@ -40,8 +40,8 @@ export default function Hero() {
               <li key={link.href}>
                 <a
                   href={link.href}
-                  target={link.href.startsWith('http') ? '_blank' : undefined}
-                  rel={link.href.startsWith('http') ? 'noreferrer' : undefined}
+                  target={link.href.startsWith('mailto:') ? undefined : '_blank'}
+                  rel={link.href.startsWith('mailto:') ? undefined : 'noreferrer'}
                   className="text-ink underline decoration-rule decoration-1 underline-offset-[0.3em] transition-colors hover:text-trace hover:decoration-trace"
                 >
                   {link.label}

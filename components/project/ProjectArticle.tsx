@@ -22,12 +22,14 @@ export default function ProjectArticle({
   subtitle,
   meta,
   links,
+  back,
   children,
 }: {
   title: string;
   subtitle?: string;
   meta?: MetaItem[];
   links?: ProjectLink[];
+  back?: ProjectLink;
   children: ReactNode;
 }) {
   const { language } = useLanguage();
@@ -39,10 +41,10 @@ export default function ProjectArticle({
         <article>
           <header className="border-b border-rule pb-8 pt-10 md:pt-14">
             <Link
-              href="/#work"
+              href={back?.href ?? '/#work'}
               className="text-sm text-ink-2 underline decoration-rule decoration-1 underline-offset-[0.3em] transition-colors hover:text-trace hover:decoration-trace"
             >
-              {BACK[language]}
+              {back ? back.label[language] : BACK[language]}
             </Link>
 
             <h1 className="mt-6 max-w-[22ch] font-serif text-[clamp(2rem,5vw,3.25rem)] font-normal leading-[1.06] tracking-[-0.02em]">
@@ -159,14 +161,16 @@ export function Gallery({
   items,
   columns = 3,
   portrait = false,
+  className = 'my-8',
 }: {
   items: { src: string; alt?: string; caption?: string }[];
+  className?: string;
   columns?: 2 | 3;
   portrait?: boolean;
 }) {
   return (
     <div
-      className={`my-8 grid gap-5 ${
+      className={`${className} grid gap-5 ${
         columns === 2 ? 'sm:grid-cols-2' : 'sm:grid-cols-2 lg:grid-cols-3'
       }`}
     >

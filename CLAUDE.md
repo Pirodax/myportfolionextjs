@@ -84,10 +84,14 @@ intentional, so a missing screenshot never looks like a broken page.
   server and client render identical markup.
 - `project/ProjectArticle` — the shell every project page uses, plus the
   `Figure` and `Gallery` helpers
+- `/gdg` (`app/gdg/page.tsx`) — the GDG chapter's events, rendered from
+  `leadership.events` (newest first, photos in `public/GDG/`); linked from
+  `BeyondTheLab`
 
 ## Notes
 
-- The CV is served from `public/CV/Ludovic-Bergeron-CV.pdf`. That path is fixed:
-  updating the CV means replacing that file, not editing code.
+- The CV is served from `public/CV/CV_Ludovic_BERGERON.pdf` (`identity.cv`).
+  Updating the CV means replacing that file, not editing code. Every CV link
+  (header, hero, footer) opens it in a new tab.
 - Always use `Image` from `next/image`.
 - Sentry, Vercel Analytics and Speed Insights are configured and in use.

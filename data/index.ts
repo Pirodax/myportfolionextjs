@@ -309,10 +309,10 @@ export const interests = [
     } as Bilingual,
   },
   {
-    label: { en: "Mountains", fr: "Montagne" } as Bilingual,
+    label: { en: "Sport", fr: "Sport" } as Bilingual,
     text: {
-      en: "Climbing, and long-distance treks, most recently the Tour du Mont Blanc.",
-      fr: "Escalade et treks au long cours — dernier en date, le Tour du Mont-Blanc.",
+      en: "Climbing and trekking, most recently the Tour du Mont Blanc.",
+      fr: "Escalade et trek (randonnée), dernier en date, le Tour du Mont-Blanc.",
     } as Bilingual,
   },
 ];
@@ -388,8 +388,65 @@ export const leadership = {
     } as Bilingual,
     href: "https://gdg.community.dev/gdg-on-campus-esiea-paris-france/",
   },
-  /* Add an entry here after each event: { date, title: {en, fr}, img } */
-  events: [] as { date: string; title: Bilingual; img?: string }[],
+  /* Events run by the chapter, newest first. Rendered on /gdg. */
+  events: [
+    {
+      id: "kaspa-hackathon",
+      date: { en: "28 November 2026", fr: "28 novembre 2026" },
+      place: { en: "EPITA, Paris", fr: "EPITA, Paris" },
+      role: { en: "Co-organiser and host", fr: "Co-organisateur et animateur" },
+      title: { en: "Build AI on Kaspa, a hackathon", fr: "Build AI on Kaspa, un hackathon" },
+      body: {
+        en: "Co-organised with GDG EPITA and sponsored by the Kaspa community: teams had nine hours to build the AI solution that makes the best use of Kaspa's blockchain technology. I usually compete in hackathons; this time I hosted one.",
+        fr: "Co-organisé avec le GDG EPITA et sponsorisé par la communauté Kaspa : les équipes avaient neuf heures pour construire la solution d'IA qui exploite le mieux la blockchain Kaspa. D'habitude je participe aux hackathons ; cette fois, j'en animais un.",
+      },
+      photos: [
+        { src: "/GDG/kaspa-opening.png", alt: { en: "Opening of the Build AI on Kaspa hackathon", fr: "Ouverture du hackathon Build AI on Kaspa" } },
+        { src: "/GDG/kaspa-closing.png", alt: { en: "Closing of the hackathon in the lecture hall", fr: "Clôture du hackathon dans l'amphithéâtre" } },
+        { src: "/GDG/kaspa-mentoring.png", alt: { en: "A team presenting its idea during the day", fr: "Une équipe présente son idée pendant la journée" } },
+        { src: "/GDG/kaspa-table.png", alt: { en: "Kaspa and Google goodies on a table", fr: "Goodies Kaspa et Google sur une table" } },
+      ],
+    },
+    {
+      id: "devfest-paris-2026",
+      date: { en: "2026", fr: "2026" },
+      place: { en: "Paris", fr: "Paris" },
+      role: { en: "Booth organiser", fr: "Organisation d'un stand" },
+      title: { en: "DevFest Paris 2026", fr: "DevFest Paris 2026" },
+      body: {
+        en: "With GDG 42 and GDG EPITA, we ran the Vibe Coding Lounge, a booth where visitors built and shipped ideas in minutes with AI, from students to senior engineers.",
+        fr: "Avec le GDG 42 et le GDG EPITA, nous avons tenu le Vibe Coding Lounge, un stand où les visiteurs construisaient et livraient une idée en quelques minutes avec l'IA, des étudiants aux ingénieurs confirmés.",
+      },
+      photos: [
+        { src: "/GDG/devfest-community.png", alt: { en: "Group photo of the DevFest Paris organisers and volunteers", fr: "Photo de groupe des organisateurs et bénévoles du DevFest Paris" } },
+        { src: "/GDG/devfest-booth.png", alt: { en: "The Vibe Coding Lounge booth", fr: "Le stand Vibe Coding Lounge" } },
+        { src: "/GDG/devfest-team.png", alt: { en: "The booth team at DevFest Paris", fr: "L'équipe du stand au DevFest Paris" } },
+      ],
+    },
+    {
+      id: "agentic-ai-workshop",
+      date: null,
+      place: { en: "ESIEA, Paris", fr: "ESIEA, Paris" },
+      role: { en: "Speaker", fr: "Intervenant" },
+      title: { en: "Agentic AI workshop, the chapter's first event", fr: "Atelier IA agentique, le premier événement du chapitre" },
+      body: {
+        en: "An introduction to AI agents and multi-agent systems, then a hands-on session with modern agent frameworks, and an afterwork. I gave one of the three talks.",
+        fr: "Une introduction aux agents IA et aux systèmes multi-agents, puis une session pratique sur des frameworks d'agents récents, et un afterwork. J'ai donné l'une des trois interventions.",
+      },
+      photos: [
+        { src: "/GDG/workshop-talk.png", alt: { en: "Talk on autonomous agents in front of the audience", fr: "Intervention sur les agents autonomes devant le public" } },
+        { src: "/GDG/workshop-agents.png", alt: { en: "Speakers presenting agentic AI", fr: "Les intervenants présentent l'IA agentique" } },
+      ],
+    },
+  ] as {
+    id: string;
+    date: Bilingual | null;
+    place: Bilingual;
+    role: Bilingual;
+    title: Bilingual;
+    body: Bilingual;
+    photos: { src: string; alt: Bilingual }[];
+  }[],
 };
 
 /* --------------------------------------------------------------------------
