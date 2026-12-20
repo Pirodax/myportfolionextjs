@@ -10,7 +10,7 @@ export type Bilingual = { en: string; fr: string };
 
 export const identity = {
   name: "Ludovic Bergeron",
-  email: "ludo.bergeron@icloud.com",
+  email: "ludovic.bergeron.pro@gmail.com",
   github: "https://github.com/Pirodax",
   linkedin: "https://www.linkedin.com/in/bergeronludovic",
   // Replace this file to update the CV; nothing else needs to change.
